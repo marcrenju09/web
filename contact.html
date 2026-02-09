@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sarap Kitchen</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5deb3 0%, #daa520 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8b4513;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        nav {
+            background-color: #a0522d;
+            padding: 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #8b4513;
+            color: #ffd700;
+        }
+        .contact-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .intro-statement {
+            background-color: white;
+            padding: 40px;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            border-left: 8px solid #daa520;
+            text-align: center;
+        }
+        .intro-statement h2 {
+            font-size: 2em;
+            color: #8b4513;
+            font-weight: bold;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+        .contact-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            border-top: 4px solid #daa520;
+        }
+        .contact-card h3 {
+            color: #8b4513;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        .contact-card p {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        .contact-card a {
+            color: #8b4513;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .contact-card a:hover {
+            color: #daa520;
+            text-decoration: underline;
+        }
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        .social-links a {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            line-height: 45px;
+            text-align: center;
+            background-color: #8b4513;
+            color: white;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1.3em;
+            transition: background-color 0.3s;
+        }
+        .social-links a:hover {
+            background-color: #a0522d;
+        }
+        .college-section {
+            background-color: white;
+            padding: 40px;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .college-section h3 {
+            color: #8b4513;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #daa520;
+            padding-bottom: 10px;
+        }
+        .college-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .college-info p {
+            font-size: 1.1em;
+            line-height: 1.9;
+            color: #555;
+        }
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        @media (max-width: 768px) {
+            .college-info {
+                grid-template-columns: 1fr;
+            }
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
+        }
+        footer {
+            background-color: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+        footer h4 {
+            margin-bottom: 15px;
+        }
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍳 Sarap Kitchen</h1>
+        <p>Authentic Filipino Food Recipes</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activity2.html">Recipes</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="contact-container">
+        <div class="intro-statement">
+            <h2>"Have a question, suggestion, or feedback? We'd love to hear from you!"</h2>
+        </div>
+        
+        <div class="contact-methods">
+            <div class="contact-card">
+                <h3>📧 Email</h3>
+                <p>Send us your questions and feedback</p>
+                <p>
+                    <a href="mailto:marc@sarapkitchen.com">marcrenju09@gmail.com</a>
+                </p>
+                <p style="font-size: 0.95em; color: #999; margin-top: 15px;">
+                    We respond to all emails within 24 hours.
+                </p>
+            </div>
+            
+            <div class="contact-card">
+                <h3>📱 Phone</h3>
+                <p>Call us during business hours</p>
+                <p>
+                    <a href="tel:+639123456789">+63 951 667 6676</a>
+                </p>
+                <p style="font-size: 0.95em; color: #999; margin-top: 15px;">
+                    Mon-Fri: 9:00 AM - 6:00 PM (PH Time)
+                </p>
+            </div>
+            
+            <div class="contact-card">
+                <h3>🌐 Social Media</h3>
+                <p>Follow us on social media for daily recipes and updates</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/marcrenju11" target="_blank" title="Facebook">f</a>
+                    <a href="https://instagram.com/enju.rmarc" target="_blank" title="Instagram">📷</a>
+                    <a href="https://twitter.com/" target="_blank" title="Twitter">𝕏</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="college-section">
+            <h3>🏫 Binalatongan Community College</h3>
+            <div class="college-info">
+                <div>
+                    <p>
+                        <strong>Institution:</strong> Binalatongan Community College (BCC)<br><br>
+                        <strong>Location:</strong><br>
+                        Ilang, San Carlos City<br>
+                        Pangasinan, Philippines<br><br>
+                        <strong>About BCC:</strong><br>
+                        Binalatongan Community College (BCC) in San Carlos City, Pangasinan, 
+                        is a local government-funded institution established in 2006 to provide affordable, 
+                        quality higher education to residents. Located in Brgy. Ilang, it offers free tuition
+                         for programs like Bachelor of Elementary Education and BS Information Technology, 
+                         empowering underserved students.
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <strong>Vision:</strong><br>
+                        The Binalatongan Community College shall be a source of inspiration, pride, 
+                        and cornerstone of emerging opportunities in producing 21st century professionals in the 
+                        global community.<br><br>
+                        <strong>Mission:</strong><br>
+                        The Binalatongan Community College shall provide advanced technological and professional 
+                        education leading to an academic degree inculcating in them good values and desirable personality 
+                        to sustain a purpose-oriented BCCian spirit. It shall develop competitive graduates with transformative 
+                        knowledge, skills, and attitude in instruction, research, extension, and production services.
+                    </p>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 30px; border-bottom: 3px solid #daa520; padding-bottom: 10px;">Location Map</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3836.7569234947878!2d120.34903977365228!3d15.921800543370791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x339145d16fcc8e79%3A0x821208c424536ac3!2sBinalatongan%20Community%20College!5e0!3m2!1sen!2sph!4v1770574079262!5m2!1sen!2sph" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <h4>&copy; 2026 Sarap Kitchen</h4>
+        <p>Authentic Filipino Food Recipes</p>
+        <p style="margin-top: 20px; margin-bottom: 15px;">
+            <strong>Web Developer:</strong> Marc Renju G. Ferrer
+        </p>
+        <p>
+            <a href="mailto:marc@sarapkitchen.com">✉️ marcrenju09@gmail.com</a> | 
+            <a href="tel:+639123456789">📱 +63 951 667 6676</a>
+        </p>
+        <p style="margin-top: 15px;">
+            <a href="https://facebook.com/marcrenju11" target="_blank">Facebook</a> | 
+            <a href="https://instagram.com/enju.rmarc" target="_blank">Instagram</a> | 
+            <a href="https://twitter.com/" target="_blank">Twitter</a>
+        </p>
+    </footer>
+</body>
+</html>

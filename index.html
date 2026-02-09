@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sarap Kitchen</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5deb3 0%, #daa520 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8b4513;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.3em;
+            font-style: italic;
+        }
+        nav {
+            background-color: #a0522d;
+            padding: 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #8b4513;
+            color: #ffd700;
+        }
+        .hero {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .hero img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            border: 5px solid #8b4513;
+        }
+        .tagline {
+            background-color: white;
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            border-left: 8px solid #daa520;
+        }
+        .tagline h2 {
+            text-align: center;
+            font-size: 3em;
+            color: #8b4513;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        .intro {
+            background-color: white;
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: left;
+        }
+        .intro h3 {
+            color: #8b4513;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .intro p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #555;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #8b4513;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+        .cta-button:hover {
+            background-color: #a0522d;
+            transform: scale(1.05);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .feature-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            border-top: 4px solid #daa520;
+        }
+        .feature-card h4 {
+            color: #8b4513;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        .feature-card p {
+            color: #666;
+        }
+        footer {
+            background-color: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+        footer h4 {
+            margin-bottom: 15px;
+        }
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍳 Sarap Kitchen</h1>
+        <p>Authentic Filipino Food Recipes</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activity2.html">Recipes</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+   
+    
+    <div class="tagline">
+        <h2>🌟 Discover the Flavors of the Philippines 🌟</h2>
+        <p style="font-size: 1.3em; color: #8b4513;">Where Tradition Meets Taste, One Recipe at a Time</p>
+    </div>
+    
+    <div class="intro">
+        <h3>Welcome to Sarap Kitchen</h3>
+        <p>
+            Sarap Kitchen is your ultimate destination for authentic Filipino recipes that have been passed down through generations. 
+            From the rich and savory flavors of Chicken Adobo to the creamy spiciness of Bicol Express, we bring the heart of Filipino 
+            cuisine directly to your kitchen. Each recipe is carefully crafted to ensure you can recreate the authentic taste of the Philippines 
+            in your own home. Whether you're a seasoned cook or just beginning your culinary journey, Sarap Kitchen has something delicious 
+            waiting for you. Join us as we celebrate the rich culinary heritage of Filipino food!
+        </p>
+        <a href="activity2.html" class="cta-button">Explore Our Recipes</a>
+    </div>
+    
+    <div class="features">
+        <div class="feature-card">
+            <h4>🥘 Authentic Recipes</h4>
+            <p>Traditional Filipino dishes prepared with authentic ingredients and time-tested methods for genuine flavor.</p>
+        </div>
+        <div class="feature-card">
+            <h4>📖 Easy to Follow</h4>
+            <p>Step-by-step instructions that guide you through every stage of cooking for guaranteed success.</p>
+        </div>
+        <div class="feature-card">
+            <h4>🌶️ Flavorful</h4>
+            <p>Bold, savory, and aromatic flavors that transport you straight to the bustling kitchens of the Philippines.</p>
+        </div>
+        <div class="feature-card">
+            <h4>👨‍🍳 Expert Guidance</h4>
+            <p>Curated by passionate food enthusiasts who understand the essence of Filipino cooking traditions.</p>
+        </div>
+    </div>
+    
+    <footer>
+        <h4>&copy; 2026 Sarap Kitchen</h4>
+        <p>Authentic Filipino Food Recipes</p>
+        <p style="margin-top: 20px; margin-bottom: 15px;">
+            <strong>Web Developer:</strong> Marc Renjû G. Ferrer
+        </p>
+        <p>
+            <a href="mailto:marc@sarapkitchen.com">✉️ marcrenju09@gmail.com</a> | 
+            <a href="tel:+639516676676">📱 +63 951 667 6676</a>
+        </p>
+        <p style="margin-top: 15px;">
+            <a href="https://facebook.com/marcrenju11" target="_blank">Facebook</a> | 
+            <a href="https://instagram.com/enju.rmarc" target="_blank">Instagram</a> | 
+            <a href="https://twitter.com/" target="_blank">Twitter</a>
+        </p>
+    </footer>
+</body>
+</html>

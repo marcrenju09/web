@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Recipes - Sarap Kitchen</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5deb3 0%, #daa520 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8b4513;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.3em;
+            font-style: italic;
+        }
+        nav {
+            background-color: #a0522d;
+            padding: 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #8b4513;
+            color: #ffd700;
+        }
+        .recipes-container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .intro-section {
+            background-color: white;
+            padding: 40px;
+            margin-bottom: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            border-left: 8px solid #daa520;
+        }
+        .intro-section h2 {
+            color: #8b4513;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        .intro-section p {
+            font-size: 1.1em;
+            color: #666;
+        }
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .recipe-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .recipe-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        .recipe-image {
+            width: 100%;
+            height: 200px;
+            background-color: #daa520;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            color: #8b4513;
+        }
+        .recipe-content {
+            padding: 20px;
+        }
+        .recipe-content h3 {
+            color: #8b4513;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+        .recipe-content p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+            font-size: 0.95em;
+        }
+        .recipe-link {
+            display: inline-block;
+            background-color: #8b4513;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .recipe-link:hover {
+            background-color: #a0522d;
+        }
+        .difficulty {
+            display: inline-block;
+            background-color: #fff8dc;
+            color: #8b4513;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .difficulty.easy {
+            background-color: #c8e6c9;
+            color: #2e7d32;
+        }
+        .difficulty.medium {
+            background-color: #ffe0b2;
+            color: #e65100;
+        }
+        .cta-section {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-top: 50px;
+        }
+        .cta-section h3 {
+            color: #8b4513;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #8b4513;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+            margin-top: 15px;
+        }
+        .cta-button:hover {
+            background-color: #a0522d;
+        }
+        footer {
+            background-color: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+        footer h4 {
+            margin-bottom: 15px;
+        }
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍳 Sarap Kitchen</h1>
+        <p>Authentic Filipino Food Recipes</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activity2.html">Recipes</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="recipes-container">
+        <div class="intro-section">
+            <h2>🥘 Our Featured Recipes</h2>
+            <p>Discover authentic Filipino dishes that have been perfected through generations. Each recipe is carefully crafted with easy-to-follow instructions and delicious results guaranteed!</p>
+        </div>
+        
+        <div class="recipe-grid">
+            <div class="recipe-card">
+                <div class="recipe-image">🍗</div>
+                <div class="recipe-content">
+                    <h3>Chicken Adobo</h3>
+                    <div class="difficulty easy">Easy</div>
+                    <p>A famous Filipino dish made with chicken braised in soy sauce, vinegar, garlic, and spices. This beloved classic combines savory, tangy flavors.</p>
+                    <a href="activity1-p1.html" class="recipe-link">View Recipe →</a>
+                </div>
+            </div>
+            
+            <div class="recipe-card">
+                <div class="recipe-image">🌶️</div>
+                <div class="recipe-content">
+                    <h3>Bicol Express</h3>
+                    <div class="difficulty medium">Medium</div>
+                    <p>A creamy, spicy stew with pork, coconut milk, and chili peppers. The perfect balance of heat and creaminess in every bite.</p>
+                    <a href="activity1-p2.html" class="recipe-link">View Recipe →</a>
+                </div>
+            </div>
+            
+            <div class="recipe-card">
+                <div class="recipe-image">🥘</div>
+                <div class="recipe-content">
+                    <h3>Pork Sinigang</h3>
+                    <div class="difficulty easy">Easy</div>
+                    <p>A sour and savory stew with tamarind broth and vegetables. A tangy Filipino favorite that's perfect with rice.</p>
+                    <a href="activity1-p3.html" class="recipe-link">View Recipe →</a>
+                </div>
+            </div>
+            
+            <div class="recipe-card">
+                <div class="recipe-image">🐟</div>
+                <div class="recipe-content">
+                    <h3>Bangus Paksiw</h3>
+                    <div class="difficulty easy">Easy</div>
+                    <p>A tangy fish dish cooked in vinegar with garlic and spices. Bold, distinctive flavors in a simple yet flavorful preparation.</p>
+                    <a href="activity1-p4.html" class="recipe-link">View Recipe →</a>
+                </div>
+            </div>
+            
+            <div class="recipe-card">
+                <div class="recipe-image">🌿</div>
+                <div class="recipe-content">
+                    <h3>Laing</h3>
+                    <div class="difficulty medium">Medium</div>
+                    <p>A spicy taro leaf dish with coconut milk. A specialty from the Bicol region with rich, aromatic flavors.</p>
+                    <a href="activity1-p5.html" class="recipe-link">View Recipe →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <h3>Ready to Cook?</h3>
+            <p>Start your culinary adventure with any of our featured recipes. Each dish is a journey into authentic Filipino cuisine!</p>
+            <a href="index.html" class="cta-button">← Back to Home</a>
+        </div>
+    </div>
+    
+    <footer>
+        <h4>&copy; 2026 Sarap Kitchen</h4>
+        <p>Authentic Filipino Food Recipes</p>
+        <p style="margin-top: 20px; margin-bottom: 15px;">
+            <strong>Web Developer:</strong> Marc Renjû G. Ferrer
+        </p>
+        <p>
+            <a href="mailto:marc@sarapkitchen.com">✉️ marcrenju09@gmail.com</a> | 
+            <a href="tel:+639516676676">📱 +63 951 667 6676</a>
+        </p>
+        <p style="margin-top: 15px;">
+            <a href="https://facebook.com/marcrenju11" target="_blank">Facebook</a> | 
+            <a href="https://instagram.com/enju.rmarc" target="_blank">Instagram</a> | 
+            <a href="https://twitter.com/" target="_blank">Twitter</a>
+        </p>
+    </footer>
+</body>
+</html>
